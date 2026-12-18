@@ -74,7 +74,7 @@
 
   <!-- seta keylogger -> keylog -->
   <path d="M 630 318 L 598 318 L 598 380 L 445 380 L 445 396" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#seta)"/>
-  <text x="604" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">grava</text>
+  <text x="614" y="362" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">grava</text>
 
   <!-- enviar email -->
   <rect x="630" y="396" width="280" height="64" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
