@@ -1,0 +1,12 @@
+
+[início] Restaurando 7 arquivo(s)...
+  [restaurado] sandbox/vitima/backup_importante.txt
+  [restaurado] sandbox/vitima/clientes_ficticios.csv
+  [restaurado] sandbox/vitima/documentos/contrato_modelo.txt
+  [restaurado] sandbox/vitima/financeiro_ficticio.csv
+  [restaurado] sandbox/vitima/notas_reuniao.txt
+  [restaurado] sandbox/vitima/projetos/escopo.txt
+  [restaurado] sandbox/vitima/projetos/ideias.md
+
+[ok] 7 arquivo(s) restaurado(s). Nota de resgate e metadados removidos.
+[ok] Chave de demonstração mantida para novas execuções.

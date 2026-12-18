@@ -1,0 +1,13 @@
+
+[início] Cifrando 7 arquivo(s) em sandbox/vitima/
+  [cifrado] sandbox/vitima/backup_importante.txt -> sandbox/vitima/backup_importante.txt.locked
+  [cifrado] sandbox/vitima/clientes_ficticios.csv -> sandbox/vitima/clientes_ficticios.csv.locked
+  [cifrado] sandbox/vitima/documentos/contrato_modelo.txt -> sandbox/vitima/documentos/contrato_modelo.txt.locked
+  [cifrado] sandbox/vitima/financeiro_ficticio.csv -> sandbox/vitima/financeiro_ficticio.csv.locked
+  [cifrado] sandbox/vitima/notas_reuniao.txt -> sandbox/vitima/notas_reuniao.txt.locked
+  [cifrado] sandbox/vitima/projetos/escopo.txt -> sandbox/vitima/projetos/escopo.txt.locked
+  [cifrado] sandbox/vitima/projetos/ideias.md -> sandbox/vitima/projetos/ideias.md.locked
+[info] Nota de resgate criada em sandbox/vitima/LEIA_ISSO.txt
+
+[ok] 7 arquivo(s) cifrado(s). Metadados em sandbox/metadados_cifragem.json.
+[ok] Simulação concluída. Nenhum arquivo fora de sandbox/ foi tocado.

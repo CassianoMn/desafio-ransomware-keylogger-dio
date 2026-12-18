@@ -1,0 +1,21 @@
+Verificação de integridade
+  Baseline: 7 arquivo(s)
+  Agora:    8 arquivo(s)
+
+  [AUSENTE]  backup_importante.txt
+  [AUSENTE]  clientes_ficticios.csv
+  [AUSENTE]  documentos/contrato_modelo.txt
+  [AUSENTE]  financeiro_ficticio.csv
+  [AUSENTE]  notas_reuniao.txt
+  [AUSENTE]  projetos/escopo.txt
+  [AUSENTE]  projetos/ideias.md
+  [NOVO]     LEIA_ISSO.txt
+  [NOVO]     backup_importante.txt.locked
+  [NOVO]     clientes_ficticios.csv.locked
+  [NOVO]     documentos/contrato_modelo.txt.locked
+  [NOVO]     financeiro_ficticio.csv.locked
+  [NOVO]     notas_reuniao.txt.locked
+  [NOVO]     projetos/escopo.txt.locked
+  [NOVO]     projetos/ideias.md.locked
+
+Resumo: 0 alterado(s), 7 ausente(s), 8 novo(s).

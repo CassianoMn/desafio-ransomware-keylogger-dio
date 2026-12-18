@@ -1,0 +1,5 @@
+Verificação de integridade
+  Baseline: 7 arquivo(s)
+  Agora:    7 arquivo(s)
+
+  Nenhuma alteração detectada.

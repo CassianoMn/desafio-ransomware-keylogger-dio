@@ -1,0 +1,28 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+
+# Saídas geradas em tempo de execução (não versionar)
+sandbox/vitima/
+sandbox/chave_demo.key
+sandbox/metadados_cifragem.json
+sandbox/baseline_integridade.json
+sandbox/keylog.txt
+sandbox/keylog*.txt
+sandbox/*.tmp
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

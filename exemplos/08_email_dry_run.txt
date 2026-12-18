@@ -1,0 +1,45 @@
+Configuração SMTP
+  Servidor: smtp.example.com:587
+  Usuário:  lab***
+  Destino:  lab@example.com
+  Anexo:    sandbox/keylog_exemplo.txt (666 bytes)
+
+[dry-run] Nenhum e-mail será enviado.
+  Assunto: [LAB DIO] Log do keylogger educacional
+  --- corpo da mensagem ---
+  | Olá,
+  | 
+  | Este e-mail foi gerado pelo laboratório educacional do Desafio DIO.
+  | 
+  | Anexo: keylog_exemplo.txt (666 bytes)
+  | Origem: sandbox/keylog_exemplo.txt
+  | 
+  | O arquivo contém teclas digitadas apenas na janela do keylogger
+  | educacional, usando dados fictícios. O envio foi iniciado manualmente
+  | pelo operador do laboratório.
+  | 
+  | Em um ataque real, a exfiltração seria silenciosa e automatizada, e o
+  | tráfego poderia sair pela porta 587/465 (SMTP), 443 (HTTPS) ou DNS.
+  | Por isso, monitorar tráfego de saída e revisar processos desconhecidos
+  | é tão importante.
+  | 
+  | — Laboratório DIO (uso exclusivamente educacional)
+  --- prévia do log (primeiras 15 linhas) ---
+  | 
+  | === SESSÃO 2026-12-18 17:03:46 ===
+  | # Escopo: somente a janela do keylogger educacional.
+  | [17:03:46.820] O
+  | [17:03:46.820] l
+  | [17:03:46.820] á
+  | [17:03:46.820] ,
+  | [17:03:46.820] [ESPAÇO]
+  | [17:03:46.820] m
+  | [17:03:46.820] u
+  | [17:03:46.820] n
+  | [17:03:46.820] d
+  | [17:03:46.820] o
+  | [17:03:46.820] !
+  | [17:03:46.820] [ENTER]
+  | ... (17 linha(s) omitida(s))
+
+Para enviar de verdade, use --enviar (requer credenciais válidas).

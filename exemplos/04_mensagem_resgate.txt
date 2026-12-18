@@ -1,0 +1,30 @@
+============================================================
+  SIMULAÇÃO EDUCACIONAL DE RANSOMWARE — NÃO É UM ATAQUE REAL
+============================================================
+
+Data da simulação: 18/12/2026 17:03:46
+Arquivos de teste afetados: 7
+
+Seus arquivos fictícios foram cifrados com criptografia simétrica
+(Fernet/AES) pelo laboratório do Desafio DIO.
+
+Para restaurar os arquivos, execute na raiz do projeto:
+
+    python ransomware/simulador_ransomware.py decifrar
+
+A chave deste laboratório está em:
+
+    sandbox/chave_demo.key
+
+Em um ransomware real:
+- a chave NÃO ficaria no computador da vítima;
+- os criminosos pediriam pagamento (geralmente em criptomoeda);
+- os backups poderiam ter sido apagados ou cifrados também;
+- não haveria garantia alguma de restauração após o pagamento.
+
+Este laboratório não pede pagamento, não se espalha, não persiste no
+sistema e não toca em nenhum arquivo fora de sandbox/.
+
+Defesa é mais importante do que resgate: mantenha backups offline e
+testados, atualize os sistemas, use MFA e treine as pessoas.
+============================================================

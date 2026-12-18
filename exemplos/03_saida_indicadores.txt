@@ -1,0 +1,12 @@
+Indicadores de ransomware no laboratório
+  [!] 7 arquivo(s) com extensão suspeita .locked
+  [!]   - sandbox/vitima/backup_importante.txt.locked
+  [!]   - sandbox/vitima/clientes_ficticios.csv.locked
+  [!]   - sandbox/vitima/documentos/contrato_modelo.txt.locked
+  [!]   - sandbox/vitima/financeiro_ficticio.csv.locked
+  [!]   - sandbox/vitima/notas_reuniao.txt.locked
+  [!]   - sandbox/vitima/projetos/escopo.txt.locked
+  [!]   - sandbox/vitima/projetos/ideias.md.locked
+  [!] nota de resgate encontrada: sandbox/vitima/LEIA_ISSO.txt
+  [!] chave de demonstração presente: sandbox/chave_demo.key (esperado no lab; anômalo em produção)
+  [!] metadados de cifragem presentes: sandbox/metadados_cifragem.json (esperado no lab; anômalo em produção)
