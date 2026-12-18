@@ -566,22 +566,6 @@ normas equivalentes.
 
 ---
 
-## Como publicar no GitHub
-
-O passo a passo completo está em [`docs/COMO_PUBLICAR.md`](docs/COMO_PUBLICAR.md).
-Resumo:
-
-```powershell
-git init
-git add .
-git commit -m "feat: laboratorio educacional de ransomware e keylogger"
-git branch -M main
-gh repo create desafio-ransomware-keylogger-dio --public --source=. --remote=origin --push
-```
-
-Antes de publicar, confirme que `.env` e arquivos gerados em `sandbox/` não
-foram incluídos no commit (`git status`).
-
 ---
 
 ## Licença
